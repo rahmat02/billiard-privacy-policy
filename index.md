@@ -1,80 +1,74 @@
-# Privacy Policy - Billing Billiard App
+# Kebijakan Privasi — Kasir & Billing Billiard
 
-**Last updated: March 22, 2026**
+Berlaku sejak: 26 Desember 2026
 
-## Introduction
+Kebijakan ini menjelaskan data yang dipakai aplikasi **Kasir & Billing Billiard** ("Kasir Billiard") buatan **TenggaraDev**, Mataram, Indonesia.
 
-Tenggara Dev ("we", "our", or "us") operates the Billing Billiard App mobile application (the "Service").
+## Ringkasnya
 
-This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service.
+- Data usaha Anda disimpan di perangkat Anda sendiri.
+- Data hanya dikirim ke internet bila Anda memakai fitur **Laporan Web**. Fitur ini opsional dan tidak aktif dengan sendirinya.
+- Kami tidak menjual data Anda, tidak menampilkan iklan, dan tidak memakai pelacak.
 
-## Information Collection and Use
+## Data yang disimpan di perangkat
 
-### Permissions Used
+Transaksi, meja, produk, pelanggan, user kasir, stok, pembelian, catatan keuangan, dan pengaturan usaha disimpan di dalam aplikasi pada perangkat Anda. Sandi user kasir disimpan dalam bentuk teracak (hash), bukan sandi aslinya.
 
-Our app requires the following permissions:
+File backup disimpan di folder Download perangkat dan **tidak dienkripsi**. Simpan file itu di tempat yang aman.
 
-#### 1. Bluetooth Permission
-- **Purpose**: To connect to Bluetooth thermal printers for printing receipts and billing information
-- **Data Collected**: Device names of paired Bluetooth printers
-- **Data Storage**: Saved locally on your device only
-- **Data Sharing**: Not shared with any third parties
+## Data yang dikirim bila Laporan Web aktif
 
-#### 2. Location Permission (Android 11 and below)
-- **Purpose**: Required by Android OS for Bluetooth device scanning (Android system requirement)
-- **Data Collected**: No actual location data is collected or stored
-- **Note**: This permission is only used to enable Bluetooth scanning functionality
+Laporan Web dipakai untuk melihat penjualan dari jauh lewat browser. Sesudah admin menghubungkannya, aplikasi mengirim:
 
-#### 3. Storage Permission
-- **Purpose**: To backup and restore application database
-- **Data Collected**: Application database files stored in your device's Downloads folder
-- **Data Storage**: Saved locally on your device only
-- **Data Sharing**: Not shared with any third parties
+- nama dan alamat usaha;
+- penjualan sejak fitur aktif: nomor, waktu, meja, barang, jumlah, harga, diskon, total, dan cara bayar;
+- nama user kasir yang menyimpan atau menghapus penjualan;
+- penjualan yang dihapus beserta waktu penghapusannya;
+- ID perangkat, versi aplikasi, dan zona waktu;
+- email dan sandi akun Laporan Web, hanya untuk masuk. Aplikasi tidak menyimpan sandinya.
 
-#### 4. Internet Permission
-- **Purpose**: For optional features like data synchronization (if implemented)
-- **Data Collected**: None
-- **Note**: The app functions fully offline
+Yang **tidak** dikirim: nama pelanggan, nomor kartu, nama bank, kode voucher, nomor referensi pembayaran, stok, pembelian, dan catatan keuangan.
 
-## Data Storage
+Data itu dipakai hanya untuk menampilkan laporan Anda dan memastikan hanya perangkat terdaftar yang bisa mengirim penjualan.
 
-All application data including:
-- Transaction records
-- Table/desk information
-- Product/menu data
-- User settings
-- Business settings
+## Tempat penyimpanan dan pihak yang memproses
 
-Are stored **locally on your device only** using SQLite database. We do not collect, transmit, or store any of your data on external servers.
+- Data Laporan Web disimpan di proyek **Google Firebase** yang dibuat dengan akun Google milik usaha Anda. Google memprosesnya sebagai penyedia layanan, termasuk alamat IP untuk keamanan login. Lihat [Privasi dan Keamanan di Firebase](https://firebase.google.com/support/privacy).
+- TenggaraDev menyiapkan proyek itu, sehingga bisa mengaksesnya untuk pemasangan dan bantuan teknis.
+- Pembayaran langganan diproses **Google Play**. Kami tidak menerima nomor kartu atau rekening Anda.
+- Data dikirim dari aplikasi ke Firebase dengan koneksi terenkripsi (HTTPS).
 
-## Data Sharing
+Kami tidak membagikan data Anda kepada pihak lain.
 
-We **do not share** any of your data with third parties. Your data remains on your device.
+## Izin aplikasi
 
-## Data Security
+- **Bluetooth**: mencetak struk ke printer.
+- **Lokasi** (hanya Android 11 ke bawah): syarat Android untuk mencari printer Bluetooth. Lokasi Anda tidak dibaca atau disimpan.
+- **Penyimpanan** (Android lama): menyimpan file backup dan laporan.
+- **Internet dan jaringan**: mengatur lampu meja di jaringan Anda, langganan Google Play, dan Laporan Web.
+- **Notifikasi**: menampilkan waktu sewa meja yang sedang berjalan.
 
-We use industry-standard security measures to protect your data:
-- Database encryption at rest
-- Secure backup/restore mechanisms
-- No external data transmission
+## Lama penyimpanan
 
-## Children's Privacy
+- Data di perangkat tersimpan sampai Anda menghapusnya atau mencopot aplikasi. File backup di folder Download harus dihapus sendiri.
+- Data Laporan Web tersimpan sampai Anda meminta penghapusannya. Menekan **Putuskan** di aplikasi menghentikan pengiriman, tetapi tidak menghapus data yang sudah terkirim.
 
-Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
+## Menghapus data
 
-## Changes to This Privacy Policy
+Untuk menghapus data dan akun Laporan Web aplikasi Kasir & Billing Billiard:
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.
+1. Kirim email ke **tenggaradev@gmail.com** dengan judul "Hapus data Laporan Web".
+2. Tulis nama usaha dan ID perangkat (tampil di aplikasi: Informasi Usaha → Laporan Web).
+3. Kami memastikan permintaan itu dari pemilik usaha, lalu menghapus akun dan datanya paling lama 30 hari.
 
-## Contact Us
+Karena proyek Firebase memakai akun Google Anda, Anda juga bisa menghapusnya sendiri kapan saja di Firebase Console.
 
-If you have any questions about this Privacy Policy, please contact us:
+## Anak-anak
 
-- **Email**: rahmat@tenggaradev.com
-- **Developer**: Tenggara Dev
-- **Location**: Mataram, Indonesia
+Aplikasi ini ditujukan untuk pelaku usaha, bukan untuk anak di bawah 13 tahun.
 
----
+## Perubahan dan kontak
 
-**Effective Date**: March 22, 2026
-**Version**: 1.0
+Perubahan kebijakan ini diumumkan di halaman ini dengan tanggal berlaku yang baru.
+
+Pertanyaan: **tenggaradev@gmail.com** — TenggaraDev, Mataram, Indonesia.

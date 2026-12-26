@@ -1,8 +1,8 @@
-# Kebijakan Privasi — Kasir & Billing Billiard
+# Kebijakan Privasi — Kasir Billiard
 
 Berlaku sejak: 26 Desember 2026
 
-Kebijakan ini menjelaskan data yang dipakai aplikasi **Kasir & Billing Billiard** ("Kasir Billiard") buatan **TenggaraDev**, Mataram, Indonesia.
+Kebijakan ini menjelaskan data yang dipakai aplikasi **Kasir Billiard** buatan **TenggaraDev**, Mataram, Indonesia.
 
 ## Ringkasnya
 
@@ -55,7 +55,7 @@ Kami tidak membagikan data Anda kepada pihak lain.
 
 ## Menghapus data
 
-Untuk menghapus data dan akun Laporan Web aplikasi Kasir & Billing Billiard:
+Untuk menghapus data dan akun Laporan Web aplikasi Kasir Billiard:
 
 1. Kirim email ke **tenggaradev@gmail.com** dengan judul "Hapus data Laporan Web".
 2. Tulis nama usaha dan ID perangkat (tampil di aplikasi: Informasi Usaha → Laporan Web).
